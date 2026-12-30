@@ -1,19 +1,19 @@
 {
-  "medidoEm": "2026-12-29T10:47:18.760Z",
+  "medidoEm": "2026-12-30T10:47:26.057Z",
   "url": "https://main--eds-flash-demo--eadtechsa.aem.page/",
   "dispositivo": "mobile",
   "ferramenta": "Lighthouse 12.6.1",
   "notas": {
-    "desempenho": 90,
+    "desempenho": 98,
     "acessibilidade": 100,
     "praticas": 100,
     "seo": 100
   },
   "metricas": {
-    "lcpMs": 1594,
-    "fcpMs": 1170,
-    "tbtMs": 397,
-    "cls": 0.005
+    "lcpMs": 1371,
+    "fcpMs": 1071,
+    "tbtMs": 176,
+    "cls": 0
   },
   "observacao": "SEO medido sem a auditoria is-crawlable: o aem.page responde noindex de propósito."
 }
